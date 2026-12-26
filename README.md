@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vale-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/vale-header-light.svg">
-  <img alt="Vale — build, design, engineer" src="./assets/vale-header-dark.svg" width="1200">
+  <img alt="Vale — design, engineering, software. Original thorned cyber sigil in chrome and violet." src="./assets/vale-header-dark.svg" width="1200">
 </picture>
 
 # Vale
