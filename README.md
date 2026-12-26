@@ -1,47 +1,44 @@
-<p align="center">
-  <a href="https://4stoic.me"><img src="./horse.gif" width="520" alt="4Stoic — visit my personal site" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/vale-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/vale-header-light.svg">
+  <img alt="Vale — build, design, engineer" src="./assets/vale-header-dark.svg" width="1200">
+</picture>
 
-<h1 align="center">4Stoic</h1>
-<p align="center">Websites. Discord systems. The infrastructure behind them.</p>
-<p align="center">
-  <a href="https://4stoic.me">Personal site ↗</a> ·
-  <a href="https://nevlu.net">Nevlu</a> ·
-  <a href="https://avolet.ca">Avolet</a> ·
-  <a href="https://elvani.app">Elvani</a>
-</p>
+# Vale
 
-## On the workbench
+I build software at the intersection of **product design, engineering and infrastructure**. My focus is on useful web experiences, native applications and the systems that make them reliable.
 
-<table>
-<tr><th align="left">Project</th><th align="left">What I'm building</th><th align="left">Current state</th></tr>
-<tr><td><strong><a href="https://nevlu.net">Nevlu</a></strong></td><td>The development team and company behind the projects.</td><td>Coming-soon site</td></tr>
-<tr><td><strong><a href="https://avolet.ca">Avolet</a></strong></td><td>Build. Grow. Automate.<br>Website delivery, ongoing improvement and controlled automation, across Public, Core and Connect.</td><td>In development</td></tr>
-<tr><td><strong><a href="https://elvani.app">Elvani</a></strong></td><td>Discord tools for identity, tickets, moderation and service status.</td><td>In development</td></tr>
-<tr><td><strong><a href="https://4stoic.me">4stoic.me</a></strong></td><td>A cinematic personal site with a film-to-profile transition.</td><td>Live</td></tr>
-</table>
+[Personal site ↗](https://4stoic.me) &nbsp;·&nbsp; [Nevlu ↗](https://nevlu.net) &nbsp;·&nbsp; [Avolet ↗](https://avolet.ca) &nbsp;·&nbsp; [Elvani ↗](https://elvani.app)
 
-The three business sites currently show Coming Soon pages. Product links are public destinations, not claims that the full applications have launched.
+---
 
-## Engineering, beyond the interface
+## Selected work
 
-Clear boundaries. Repeatable actions. Useful failure states.
+### [Nevlu](https://nevlu.net)
+A software studio focused on websites, web applications and custom software. The goal is thoughtful design, reliable engineering and products that feel like they belong together.
 
-A small example of the approach: an activity event should respect the owner's pause control, expire when it becomes stale, and update the same message when retried.
+### [Avolet](https://avolet.ca)
+Website delivery and ongoing growth: building, improving and automating digital workflows. Designed around clear access boundaries and dependable service.
 
-```mermaid
-flowchart LR
-  E["Activity event"] --> V["Validate allowed fields"]
-  V --> P{"Paused or expired?"}
-  P -->|Yes| N["No publication"]
-  P -->|No| I["Check event ID + revision"]
-  I --> U["Update existing card"]
-```
+### [Elvani](https://elvani.app)
+A collection of Discord tools for moderation, support, identity and service status. Built around the communities that actually use them.
+
+These are active development projects. Public website links are not claims that the full applications have launched.
+
+---
+
+## How I build
+
+**Design with intent.** Purposeful typography, coherent navigation, fluid interactions and usable accessibility.
+
+**Engineer for reliability.** Clear boundaries, repeatable actions, useful failure states and measurable tests.
+
+**Keep the workflow honest.** Separate what is working locally, what has been reviewed, and what is actually live.
 
 <details>
-<summary><strong>Open the TypeScript sketch</strong></summary>
+<summary><strong>A small engineering example</strong></summary>
 
-An original, standalone illustration of the publish boundary. This is not extracted private product source.
+An original, standalone sketch of an activity-publishing boundary. This is not private product source or a claim of production behavior.
 
 ```ts
 type Activity = {
@@ -69,16 +66,14 @@ function visible(state: State, now: number): Activity | null {
 }
 ```
 
-This sketch prevents an immediate repeat. A production implementation also needs authentication, runtime validation, durable bounded idempotency, revision checks and concurrency control.
+This illustrates pause, expiry and immediate duplicate handling. Production requires authentication, runtime validation, durable idempotency, revisions and concurrency control.
 
 </details>
 
-### Tools in the current projects
+### Technology
 
-TypeScript · Node.js · React · Python · SQLite · Discord integrations · Docker · Caddy
+Rust · TypeScript · Node.js · React · Python · SQLite · Docker · Discord integrations
 
-The scoped activity connector is in progress. Its endpoint is deployed; client authentication and the complete tool-to-Discord path are still being verified.
+### Elsewhere
 
-## Elsewhere
-
-[4stoic.me ↗](https://4stoic.me) — the cinematic personal side.
+[Personal site ↗](https://4stoic.me) — the cinematic side of Vale.
