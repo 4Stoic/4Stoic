@@ -8,7 +8,7 @@
 
 I build software at the intersection of **product design, engineering and infrastructure**. My focus is on useful web experiences, native applications and the systems that make them reliable.
 
-[Personal site ↗](https://4stoic.me) &nbsp;·&nbsp; [Nevlu ↗](https://nevlu.net) &nbsp;·&nbsp; [Avolet ↗](https://avolet.ca) &nbsp;·&nbsp; [Elvani ↗](https://elvani.app)
+[Nevlu ↗](https://nevlu.net) &nbsp;·&nbsp; [Avolet ↗](https://avolet.ca) &nbsp;·&nbsp; [Elvani ↗](https://elvani.app)
 
 ---
 
@@ -74,6 +74,3 @@ This illustrates pause, expiry and immediate duplicate handling. Production requ
 
 Rust · TypeScript · Node.js · React · Python · SQLite · Docker · Discord integrations
 
-### Elsewhere
-
-[Personal site ↗](https://4stoic.me) — the cinematic side of Vale.
